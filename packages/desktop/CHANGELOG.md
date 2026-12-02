@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.29.0](https://github.com/Viren070/AIOStreams/compare/desktop-v0.28.0...desktop-v0.29.0) (2026-12-02)
+
+
+### Features
+
+* **web:** shrink picture subtitles with the sizes below normal ([02b62e0](https://github.com/Viren070/AIOStreams/commit/02b62e0b9c2f69738b44a55d743ef20386f60db9))
+* **web:** stream torrent versions with the apps' engine ([f5abe6a](https://github.com/Viren070/AIOStreams/commit/f5abe6ad9111c8363e559256b5b6b39a2ded2fdd))
+* **web:** stream usenet versions with the apps' engine ([0d99cf0](https://github.com/Viren070/AIOStreams/commit/0d99cf06981936a258e9fb0e27dda42febb137ce))
+
+
+### Bug Fixes
+
+* **desktop:** add the /lib GBM and DRI driver folders to the AppImage's environment ([0538179](https://github.com/Viren070/AIOStreams/commit/05381796c8b04037d892d8795e7a4a25eee0482c))
+* **usenet:** update the engine to v1.2.1 ([f88e97a](https://github.com/Viren070/AIOStreams/commit/f88e97a0beb6f35b94a326be4d75e5bb767e7291))
+
+
+### Performance Improvements
+
+* **desktop:** create mpv's render context on Linux when a file loads ([5453b56](https://github.com/Viren070/AIOStreams/commit/5453b56b68211e954e335e2e2621141b15beba1e))
+* **web:** draw only the cards near the screen in long lists ([7476298](https://github.com/Viren070/AIOStreams/commit/74762985bf2e1c65913527109780f245411d6833))
+
 ## [0.28.0](https://github.com/Viren070/AIOStreams/compare/desktop-v0.27.0...desktop-v0.28.0) (2026-11-21)
 
 
